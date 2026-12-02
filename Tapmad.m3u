@@ -2,15 +2,9 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-01 20:13:03 (BD Time)
-# Channels Count: 3
+# Last Updated: 2026-12-03 02:00:52 (BD Time)
+# Channels Count: 1
 # ==========================================
 
-#EXTINF:-1 tvg-id="tapmad-20459" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795686475540x302.jpg" group-title="Football",Buriram United (THA) vs Kyoto Sanga F.C. (JPN) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20454" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795686155540x302.jpg" group-title="Football",Johor Darul Ta'zim FC (MAS) vs Daejeon Hana Citizen FC (KOR) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20449" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795685734540x302.jpg" group-title="Football",Beijing FC (CHN) vs Ratchaburi FC (THA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20260" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796123533540x302.jpg" group-title="Football",Real Sociedad vs Real Madrid - MATCHDAY 23 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
