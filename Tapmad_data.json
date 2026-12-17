@@ -2,43 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "11:18:51 AM 17-12-2026",
-  "total_matches": 16,
-  "live_match": 1,
+  "last_update_time": "05:51:59 PM 17-12-2026",
+  "total_matches": 17,
+  "live_match": 2,
   "upcoming_match": 15,
   "matches": [
     {
       "status": "LIVE",
-      "content_entity_id": 20712,
-      "title": "Australia vs New Zealand",
-      "header_name": "2nd Test - New Zealand Tour of Australia 2026/27",
-      "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-17 12:30:00",
-      "seo_title": "aus-vs-nz-2nd-test-live",
-      "category_seo_title": "aus-vs-nz-2nd-test-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-    },
-    {
-      "status": "UPCOMING",
-      "content_entity_id": 21151,
-      "title": "Knockout Stage - Draw",
-      "header_name": "Knockout - AFC Champions League Two 2026/27",
-      "description": "Watch Knockout Stage - Draw live online on tapmad. The AFC Champions League Two Knockout Stage - Draw match is scheduled to take place on 17-Dec,  at 01:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-17 19:00:00",
-      "seo_title": "afc-champions-league-two",
-      "category_seo_title": "afc-champions-league-two",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796803595540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796803595540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": ""
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 20705,
       "title": "South Africa vs England",
       "header_name": "1st Test - England Tour of South Africa 2026/27",
@@ -50,10 +20,10 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 20818,
       "title": "Hobart Hurricanes vs Brisbane Heat",
       "header_name": "Group Stage - Big Bash League 2026/27",
@@ -65,7 +35,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796286963540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -93,6 +63,21 @@
       "category_seo_title": "saudi-pro-league--al-hilal-vs-abha-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231360540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797231360540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20712,
+      "title": "Australia vs New Zealand",
+      "header_name": "2nd Test - New Zealand Tour of Australia 2026/27",
+      "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-18 12:30:00",
+      "seo_title": "aus-vs-nz-2nd-test-live",
+      "category_seo_title": "aus-vs-nz-2nd-test-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
@@ -243,6 +228,36 @@
       "category_seo_title": "sprint-race-1---sharjah",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797288333540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797288333540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21186,
+      "title": "Sprint Race 2 - Sharjah",
+      "header_name": "Race 2 - UIM F1H2O World Championship 2026",
+      "description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2026-12-19 23:50:00",
+      "seo_title": "sprint-race-2-sharjah",
+      "category_seo_title": "sprint-race-2---sharjah",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797288856540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797288856540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20770,
+      "title": "Sevilla vs Racing Santander",
+      "header_name": "MATCHDAY 17 - LaLiga 2026/27",
+      "description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Sevilla vs Racing Santander live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2026-12-20 01:00:00",
+      "seo_title": "laliga-sevilla-vs-racing-santander-live",
+      "category_seo_title": "laliga--sevilla-vs-racing-santander-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412019540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797412019540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
