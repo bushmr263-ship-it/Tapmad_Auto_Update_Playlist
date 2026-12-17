@@ -2,13 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "05:53:00 AM 17-12-2026",
-  "total_matches": 15,
-  "live_match": 0,
+  "last_update_time": "11:18:51 AM 17-12-2026",
+  "total_matches": 16,
+  "live_match": 1,
   "upcoming_match": 15,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 20712,
       "title": "Australia vs New Zealand",
       "header_name": "2nd Test - New Zealand Tour of Australia 2026/27",
@@ -20,7 +20,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -228,6 +228,21 @@
       "category_seo_title": "ind-vs-sl-3rd-odi-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21180,
+      "title": "Sprint Race 1 - Sharjah",
+      "header_name": "Race 1 - UIM F1H2O World Championship 2026",
+      "description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2026-12-19 23:10:00",
+      "seo_title": "sprint-race-1-sharjah",
+      "category_seo_title": "sprint-race-1---sharjah",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797288333540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797288333540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
