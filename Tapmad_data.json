@@ -2,9 +2,9 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "07:59:23 AM 19-12-2026",
-  "total_matches": 17,
-  "live_match": 2,
+  "last_update_time": "01:45:23 PM 19-12-2026",
+  "total_matches": 18,
+  "live_match": 3,
   "upcoming_match": 15,
   "matches": [
     {
@@ -38,7 +38,7 @@
       "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 21174,
       "title": "Qualifying - Sharjah",
       "header_name": "Qualification Race - UIM F1H2O World Championship 2026",
@@ -50,7 +50,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797287922540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -258,6 +258,21 @@
       "category_seo_title": "race---grand-prix-of-sharjah",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797376003540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797376003540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20763,
+      "title": "Rayo Vallecano vs Malaga",
+      "header_name": "MATCHDAY 17 - LaLiga 2026/27",
+      "description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Rayo Vallecano vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2026-12-21 01:00:00",
+      "seo_title": "laliga-rayo-vallecano-vs-malaga-live",
+      "category_seo_title": "laliga--rayo-vallecano-vs-malaga-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413910540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797413910540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
