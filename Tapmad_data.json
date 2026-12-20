@@ -2,43 +2,28 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "06:36:50 AM 20-12-2026",
-  "total_matches": 16,
-  "live_match": 1,
+  "last_update_time": "05:57:33 PM 20-12-2026",
+  "total_matches": 18,
+  "live_match": 3,
   "upcoming_match": 15,
   "matches": [
     {
       "status": "LIVE",
-      "content_entity_id": 20712,
-      "title": "Australia vs New Zealand",
-      "header_name": "2nd Test - New Zealand Tour of Australia 2026/27",
-      "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-17 12:30:00",
-      "seo_title": "aus-vs-nz-2nd-test-live",
-      "category_seo_title": "aus-vs-nz-2nd-test-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 20705,
       "title": "South Africa vs England",
       "header_name": "1st Test - England Tour of South Africa 2026/27",
       "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-20 20:00:00",
+      "start_time_bd": "2026-12-17 20:00:00",
       "seo_title": "sa-vs-eng-1st-test-live",
       "category_seo_title": "sa-vs-eng-1st-test-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 20821,
       "title": "Perth Scorchers vs Hobart Hurricanes",
       "header_name": "Group Stage - Big Bash League 2026/27",
@@ -50,10 +35,10 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796892056540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 21192,
       "title": "Race - Grand Prix of Sharjah",
       "header_name": "Main Race - UIM F1H2O World Championship 2026",
@@ -65,7 +50,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797376003540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -159,6 +144,21 @@
     },
     {
       "status": "UPCOMING",
+      "content_entity_id": 20712,
+      "title": "Australia vs New Zealand",
+      "header_name": "2nd Test - New Zealand Tour of Australia 2026/27",
+      "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-21 12:30:00",
+      "seo_title": "aus-vs-nz-2nd-test-live",
+      "category_seo_title": "aus-vs-nz-2nd-test-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
       "content_entity_id": 20822,
       "title": "Melbourne Stars vs Brisbane Heat",
       "header_name": "Group Stage - Big Bash League 2026/27",
@@ -243,6 +243,36 @@
       "category_seo_title": "ads-vs-sct-10th-t20-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797631088540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797631088540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20719,
+      "title": "India vs Sri Lanka",
+      "header_name": "2nd T20I - Sri Lanka Tour of India 2026",
+      "description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd T20I is scheduled to be played on 24-Dec-2026 at 06:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-25 01:30:00",
+      "seo_title": "ind-vs-sl-2nd-t20i-live",
+      "category_seo_title": "ind-vs-sl-2nd-t20i-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455498540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797455498540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20706,
+      "title": "South Africa vs England",
+      "header_name": "2nd Test - England Tour of South Africa 2026/27",
+      "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-26 20:00:00",
+      "seo_title": "sa-vs-eng-2nd-test-live",
+      "category_seo_title": "sa-vs-eng-2nd-test-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035141540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
