@@ -2,28 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "05:15:46 PM 24-12-2026",
+  "last_update_time": "11:53:19 PM 24-12-2026",
   "total_matches": 16,
   "live_match": 1,
   "upcoming_match": 15,
   "matches": [
     {
       "status": "LIVE",
-      "content_entity_id": 20825,
-      "title": "Melbourne Renegades vs Hobart Hurricanes",
-      "header_name": "Group Stage - Big Bash League 2026/27",
-      "description": "Watch Big Bash League 2026/27 live on tapmad. The MLR vs HH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 11th T20 is scheduled to be played on 24-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-24 20:15:00",
-      "seo_title": "mlr-vs-hh-11th-t20-live",
-      "category_seo_title": "mlr-vs-hh-11th-t20-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797929215540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797929215540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 20719,
       "title": "India vs Sri Lanka",
       "header_name": "2nd T20I - Sri Lanka Tour of India 2026",
@@ -35,7 +20,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797455498540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -243,6 +228,21 @@
       "category_seo_title": "brh-vs-ads-15th-t20-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20830,
+      "title": "Hobart Hurricanes vs Melbourne Stars",
+      "header_name": "Group Stage - Big Bash League 2026/27",
+      "description": "Watch Big Bash League 2026/27 live on tapmad. The HH vs STA brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 16th T20 is scheduled to be played on 29-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-29 20:15:00",
+      "seo_title": "hh-vs-sta-16th-t20-live",
+      "category_seo_title": "hh-vs-sta-16th-t20-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013609540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798013610540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
