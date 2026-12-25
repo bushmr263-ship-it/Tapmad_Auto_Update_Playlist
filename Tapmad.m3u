@@ -2,9 +2,15 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-24 23:53:19 (BD Time)
-# Channels Count: 1
+# Last Updated: 2026-12-25 16:11:04 (BD Time)
+# Channels Count: 3
 # ==========================================
 
-#EXTINF:-1 tvg-id="tapmad-20719" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455498540x302.jpg" group-title="Cricket",India vs Sri Lanka - 2nd T20I - Sri Lanka Tour of India 2026
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20408" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010034540x302.jpg" group-title="Football",Mohammedan SC Ltd vs Chattogram City FC - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20404" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009955540x302.jpg" group-title="Football",Dhaka Wanderers Club vs Bangladesh Police FC - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20403" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009879540x302.jpg" group-title="Football",PWD Sports Club vs Bashundhara Kings - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
