@@ -2,43 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "05:58:31 PM 27-12-2026",
-  "total_matches": 10,
+  "last_update_time": "11:58:07 PM 27-12-2026",
+  "total_matches": 9,
   "live_match": 2,
-  "upcoming_match": 8,
+  "upcoming_match": 7,
   "matches": [
     {
       "status": "LIVE",
-      "content_entity_id": 20706,
-      "title": "South Africa vs England",
-      "header_name": "2nd Test - England Tour of South Africa 2026/27",
-      "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-26 20:00:00",
-      "seo_title": "sa-vs-eng-2nd-test-live",
-      "category_seo_title": "sa-vs-eng-2nd-test-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035141540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-    },
-    {
-      "status": "LIVE",
-      "content_entity_id": 20828,
-      "title": "Sydney Thunder vs Melbourne Renegades",
-      "header_name": "Group Stage - Big Bash League 2026/27",
-      "description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs MLR brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 14th T20 is scheduled to be played on 27-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-27 20:15:00",
-      "seo_title": "sct-vs-mlr-14th-t20-live",
-      "category_seo_title": "sct-vs-mlr-14th-t20-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797934566540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797934566540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 20720,
       "title": "India vs Sri Lanka",
       "header_name": "3rd T20I - Sri Lanka Tour of India 2026",
@@ -50,10 +20,10 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797455557540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 18738,
       "title": "Al Nassr Club (KSA) vs Al Wasl FC (UAE)",
       "header_name": "MATCHDAY 3 - AFC Champions League Elite 2026/27",
@@ -65,7 +35,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1792489177540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -78,6 +48,21 @@
       "category_seo_title": "aus-vs-nz-3rd-test-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932012540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20706,
+      "title": "South Africa vs England",
+      "header_name": "2nd Test - England Tour of South Africa 2026/27",
+      "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2026-12-28 20:00:00",
+      "seo_title": "sa-vs-eng-2nd-test-live",
+      "category_seo_title": "sa-vs-eng-2nd-test-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035141540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
