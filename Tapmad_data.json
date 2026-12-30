@@ -2,28 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "02:30:49 PM 30-12-2026",
+  "last_update_time": "10:53:10 PM 30-12-2026",
   "total_matches": 16,
   "live_match": 1,
   "upcoming_match": 15,
   "matches": [
     {
       "status": "LIVE",
-      "content_entity_id": 20831,
-      "title": "Perth Scorchers vs Sydney Thunder",
-      "header_name": "Group Stage - Big Bash League 2026/27",
-      "description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-30 20:15:00",
-      "seo_title": "per-vs-sct-17th-t20-live",
-      "category_seo_title": "per-vs-sct-17th-t20-live",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103310540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 21203,
       "title": "Qualifer Leg - Mechelen (BEL)",
       "header_name": "Race - Longines FEI Jumping World Cup 2026",
@@ -35,7 +20,7 @@
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798102981540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -129,21 +114,6 @@
     },
     {
       "status": "UPCOMING",
-      "content_entity_id": 21273,
-      "title": "Lorient vs Auxerre",
-      "header_name": "MATCHDAY 15 - French Ligue 1 2026/27",
-      "description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "start_time_bd": "2027-01-03 08:00:00",
-      "seo_title": "lorient-vs-auxerre-ligue-one-live-match",
-      "category_seo_title": "lorient-vs-auxerre-ligue-one-live-match",
-      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
-      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
-      "is_sports": true,
-      "is_channel": true,
-      "stream_url": ""
-    },
-    {
-      "status": "UPCOMING",
       "content_entity_id": 21274,
       "title": "Toulouse vs Angers",
       "header_name": "MATCHDAY 15 - French Ligue 1 2026/27",
@@ -153,6 +123,21 @@
       "category_seo_title": "toulouse-vs-angers-ligue-one-live-match",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530711540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530711540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21273,
+      "title": "Lorient vs Auxerre",
+      "header_name": "MATCHDAY 15 - French Ligue 1 2026/27",
+      "description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2027-01-03 08:00:00",
+      "seo_title": "lorient-vs-auxerre-ligue-one-live-match",
+      "category_seo_title": "lorient-vs-auxerre-ligue-one-live-match",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
@@ -183,6 +168,21 @@
       "category_seo_title": "sys-vs-ads-22nd-t20-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525249540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21366,
+      "title": "India vs Zimbabwe",
+      "header_name": "1st ODI - Zimbabwe Tour of India 2027",
+      "description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2027-01-03 20:30:00",
+      "seo_title": "ind-vs-zim-1st-odi-live",
+      "category_seo_title": "ind-vs-zim-1st-odi-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628340540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
