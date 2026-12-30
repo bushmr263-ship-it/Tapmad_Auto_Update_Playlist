@@ -2,25 +2,25 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "02:20:05 AM 30-12-2026",
-  "total_matches": 15,
-  "live_match": 0,
+  "last_update_time": "07:29:01 AM 30-12-2026",
+  "total_matches": 16,
+  "live_match": 1,
   "upcoming_match": 15,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 20713,
       "title": "Australia vs New Zealand",
       "header_name": "3rd Test - New Zealand Tour of Australia 2026/27",
       "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 26-Dec-2026 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "start_time_bd": "2026-12-30 11:30:00",
+      "start_time_bd": "2026-12-26 11:30:00",
       "seo_title": "aus-vs-nz-3rd-test-live",
       "category_seo_title": "aus-vs-nz-3rd-test-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932012540x302.jpg",
       "is_sports": true,
       "is_channel": true,
-      "stream_url": ""
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
     },
     {
       "status": "UPCOMING",
@@ -228,6 +228,21 @@
       "category_seo_title": "le mans-vs-ol-ligue-one-live-match",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528607540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528607540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21278,
+      "title": "LOSC vs Strasbourg",
+      "header_name": "MATCHDAY 15 - French Ligue 1 2026/27",
+      "description": "Watch LOSC vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The LOSC vs Strasbourg match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2027-01-04 04:15:00",
+      "seo_title": "losc-vs-strasbourg-ligue-one-live-match",
+      "category_seo_title": "losc-vs-strasbourg-ligue-one-live-match",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528847540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528847540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
