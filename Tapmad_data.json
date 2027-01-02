@@ -2,13 +2,13 @@
   "name": "Tapmad Auto Update Playlist",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "09:39:37 AM 02-01-2027",
-  "total_matches": 15,
-  "live_match": 0,
+  "last_update_time": "05:13:01 PM 02-01-2027",
+  "total_matches": 18,
+  "live_match": 3,
   "upcoming_match": 15,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 20835,
       "title": "Sydney Thunder vs Perth Scorchers",
       "header_name": "Group Stage - Big Bash League 2026/27",
@@ -23,7 +23,7 @@
       "stream_url": ""
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 21395,
       "title": "Dhaka Wanderers Club vs Rahamatgonj MFS - Round 11",
       "header_name": "Round 11 - Bangladesh Football League 2026/27",
@@ -38,7 +38,7 @@
       "stream_url": ""
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "content_entity_id": 21394,
       "title": "Abahani Ltd. Dhaka vs Fortis FC Ltd.",
       "header_name": "Round 11 - Bangladesh Football League 2026/27",
@@ -228,6 +228,51 @@
       "category_seo_title": "sys-vs-ads-22nd-t20-live",
       "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
       "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525249540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21366,
+      "title": "India vs Zimbabwe",
+      "header_name": "1st ODI - Zimbabwe Tour of India 2027",
+      "description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2027-01-03 20:30:00",
+      "seo_title": "ind-vs-zim-1st-odi-live",
+      "category_seo_title": "ind-vs-zim-1st-odi-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628340540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 20707,
+      "title": "South Africa vs England",
+      "header_name": "3rd Test - England Tour of South Africa 2026/27",
+      "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "start_time_bd": "2027-01-03 20:30:00",
+      "seo_title": "sa-vs-eng-3rd-test-live",
+      "category_seo_title": "sa-vs-eng-3rd-test-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798455203540x302.jpg",
+      "is_sports": true,
+      "is_channel": true,
+      "stream_url": ""
+    },
+    {
+      "status": "UPCOMING",
+      "content_entity_id": 21373,
+      "title": "Villarreal vs Sevilla",
+      "header_name": "MATCHDAY 18 - LaLiga 2026/27",
+      "description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Villarreal vs Sevilla live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "start_time_bd": "2027-01-04 01:00:00",
+      "seo_title": "laliga-villarreal-vs-sevilla-live",
+      "category_seo_title": "laliga--villarreal-vs-sevilla-live",
+      "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798850877540x302.jpg",
+      "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798850877540x302.jpg",
       "is_sports": true,
       "is_channel": true,
       "stream_url": ""
